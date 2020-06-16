@@ -1,4 +1,3 @@
-# Running Pipes in a Docker container
 
 The Pipes image is a lightweight Java container, built on [openjdk:8-jdk-alpine](https://hub.docker.com/_/openjdk).
 
