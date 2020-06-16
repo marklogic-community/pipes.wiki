@@ -2,6 +2,9 @@
 
 <a href="./images/home/IntroducingPipes.gif" target="_blank">[[/images/home/IntroducingPipes.gif|Pipes introductory movie]]</a>
 
-Learn how to create a [minimal Pipes project](https://github.com/marklogic-community/pipes/wiki/1.-Creating-your-first-Pipes-project).
+# Welcome to Pipes!
 
-Once you've got the basics, you may want to try creating your first [real data transformation project](https://github.com/marklogic-community/pipes/wiki/2.-Transforming-data-with-Pipes).
+To learn how to run Pipes, please read the documentation here:
+https://marklogic-community.github.io/pipes/
+
+To contribute to Pipes, please read about setting up the local development environment here:
