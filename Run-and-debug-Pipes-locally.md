@@ -30,6 +30,21 @@ cd java-middle-tier
 gradle runQuasarDev
 ```
 
+If you don't want to use the default settings for the application you can provide an application-local.properties file in the folder 'java-middle-tier/src/main/resources'
+
+Here you can override properties, it can contain the following:
+```
+server.port=[portnr for the UI]
+server.servlet.session.timeout=60m
+customModulesRoot=[location where you can store custom user functions]
+mlDhfRoot=[location of your DHF project]
+```
+To use this properties file you can specify the profile on the terminal command:
+```
+cd java-middle-tier
+gradle runLocal --args='--spring.profiles.active=local'
+```
+
 # Build the jar
 ```
 cd pipes/java-middle-tier
