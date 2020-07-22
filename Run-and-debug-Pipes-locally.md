@@ -54,3 +54,12 @@ gradle buildDevPipes
 ```
 
 Resulting jar would be found at `java-middle-tier/build/libs/`
+
+# Tracing events (Pipes modules running on MarkLogic)
+
+Add these trace events to get more logging for Pipes specific modules in MarkLogic:
+
+```pipes-vpp``` and ```pipes-vpp-details``` => all logs for the vppBackendService
+```pipes-graphHelper``` and ```pipes-graphHelper-details``` => all logs for the pipes-graphHelper module
+```pipes-coreFuntions``` => all logs for the coreFunctions module
+```pipes-core``` and ```pipes-core-details``` => all logs for the core module
