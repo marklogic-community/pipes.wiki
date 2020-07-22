@@ -46,9 +46,11 @@ gradle runLocal --args='--spring.profiles.active=local'
 ```
 
 # Build the jar
+
+To build a jar with version information in the filename (aka "dev version"), run
 ```
 cd pipes/java-middle-tier
-gradle bootJar
+gradle buildDevPipes
 ```
 
 Resulting jar would be found at `java-middle-tier/build/libs/`
